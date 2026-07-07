@@ -1,0 +1,44 @@
+{
+  "name": "TheFactory",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": true,
+      "Modules": {
+        "$path": "src/Modules"
+      },
+      "Packages": {
+        "$path": "Packages"
+      },
+      "Assets": {
+        "$path": "Assets",
+        "$ignoreUnknownInstances": true
+      },
+      
+
+      "Datas" : {
+        "$path": "Datas"
+      }
+    },
+
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      },
+      "Services": {
+        "$path": "src/Services",
+        "$ignoreUnknownInstances": true
+      }
+    },
+
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client",
+        "$ignoreUnknownInstances": true
+        }
+      }
+    }
+  }
+}

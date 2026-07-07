@@ -1,0 +1,10 @@
+[package]
+name = "brunnogames3776/kravas-console"
+version = "0.2.0"
+authors = [ "Kro Dev" ]
+license = "MIT"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = ["rokit.toml"]
+
+[dependencies]
